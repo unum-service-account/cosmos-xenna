@@ -11,7 +11,7 @@ dependencies = [
     "jinja2",
     "loguru",
     "pulp",
-    "ray[default]>=2.46.0",
+    "ray[default]>=2.52.0",
     "tabulate",
     "obstore",
     "portpicker>=1.6.0",
