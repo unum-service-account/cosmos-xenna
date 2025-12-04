@@ -4,14 +4,14 @@ version = "0.1.8"
 description = "A framework for building and running distributed, AI-powered data pipelines using Ray"
 readme = "README.md"
 license = { file = "LICENSE" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
     "attrs",
     "cattrs",
     "jinja2",
     "loguru",
     "pulp",
-    "ray[default]>=2.46.0",
+    "ray[default]>=2.52.0",
     "tabulate",
     "obstore",
     "portpicker>=1.6.0",
